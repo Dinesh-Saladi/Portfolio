@@ -15,7 +15,7 @@ export const SITE = {
   email: "dineshsaladi79@gmail.com",
   location: "Hyderabad, India",
   timezone: "GMT+5:30",
-  availability: "SWE Intern @ Microsoft",
+  availability: "Incoming Intern @ Apple • Former Intern @ Microsoft",
   github: "https://github.com/Dinesh-Saladi",
   linkedin: "https://www.linkedin.com/in/dinesh-saladi-07a441290/",
   twitter: "https://x.com/0xdinesh79",
@@ -29,7 +29,7 @@ export const HERO_LINES = [
   { text: "SOFTWARE", ornateIndices: [] },
   { text: "ENGINEER", ornateIndices: [] },
   { text: "AI SYSTEMS  •  BACKEND ENGINEERING", ornateIndices: [] },
-  { text: "INTERN @ MICROSOFT", ornateIndices: [] },
+  { text: "INCOMING INTERN @ APPLE  •  FORMER INTERN @ MICROSOFT", ornateIndices: [] },
   { text: "BASED IN HYDERABAD", ornateIndices: [] },
 ] as const;
 
@@ -121,7 +121,7 @@ export const SKILLS = [
 
 export const ABOUT_PARAGRAPHS = {
   primary:
-    "Computer Science student at NIT Warangal and Software Engineering Intern at Microsoft. I enjoy building intelligent software systems that combine backend engineering, distributed systems, and AI agents to solve real-world problems. From autonomous multi-agent platforms to real-time applications, I focus on designing scalable, reliable systems while crafting interfaces that feel intuitive and polished.",
+    "Computer Science student at NIT Warangal, incoming intern at Apple and former Software Engineering Intern at Microsoft. I enjoy building intelligent software systems that combine backend engineering, distributed systems, and AI agents to solve real-world problems. From autonomous multi-agent platforms to real-time applications, I focus on designing scalable, reliable systems while crafting interfaces that feel intuitive and polished.",
   secondary:
     "Strong foundation in Data Structures & Algorithms, Operating Systems, DBMS, and Computer Networks, with growing interests in cloud infrastructure, developer tools, and AI-powered automation.",
 } as const;
@@ -221,6 +221,7 @@ export const METADATA: Metadata = {
     "Distributed Systems",
     "Full Stack Developer",
     "Software Engineer Intern",
+    "Apple Intern",
     "Microsoft Intern",
     "NIT Warangal",
     "Competitive Programming",
